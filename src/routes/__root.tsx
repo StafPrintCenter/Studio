@@ -5,7 +5,7 @@ import { Toaster } from "sonner";
 import appCss from "../styles.css?url";
 import { useStudio } from "@/lib/studio/store";
 import { SITE, SITE_LINK } from "@/data/site";
-import logo from "@/assets/logos.json";
+import logo from "@/assets/logos";
 import { NotFoundComponent, ErrorComponent } from "@/components/errors";
 import { CookieConsent } from "@/components/studio";
 

@@ -1,4 +1,4 @@
-import logos from "@/assets/logos.json";
+import logos from "@/assets/logos";
 import { useStudio } from "@/lib/studio/store";
 import { cn } from "@/lib/utils";
 import { SITE } from "@/data/site";
