@@ -7,5 +7,5 @@ export default {
   mw: `${LOGO}/STUDIO-MW.png`,
   dc: `${LOGO}/STUDIO-DC.png`,
   dw: `${LOGO}/STUDIO-DW.png`,
-  meta: `${HERE}/all/meta/studio.avif`,
+  meta: `${HERE}/all/meta/studio.webp`,
 };
